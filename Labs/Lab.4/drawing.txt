@@ -1,0 +1,1 @@
+RasterDrawing([Circle(5, 0, 0), Rectangle(4, 6, -2, -3)])
